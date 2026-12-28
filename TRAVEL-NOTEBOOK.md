@@ -172,3 +172,7 @@ const trip = {
 - [ ] 실제 브라우저에서 미리보기를 열어 주요 동작을 테스트했다. 테스트하지 못한 부분은 명확히 알려준다.
 
 완료 시 소스 파일, 로컬 실행 방법, 여행 정보 수정 방법, 확인이 필요한 데이터와 테스트 결과를 사용자에게 전달한다. 단순한 디자인 시안으로 멈추지 말고 여행 중 실제로 사용할 수 있는 웹을 만든다.
+
+## 라이선스
+
+이 문서는 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)에 따라 공유됩니다. 사용 및 재배포 시 출처를 [Hyunmin99/travel-notebook](https://github.com/Hyunmin99/travel-notebook)으로 표시하고, 수정한 경우 변경 사항을 밝혀 주세요.
