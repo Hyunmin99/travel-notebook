@@ -35,3 +35,7 @@
 - 이 저장소는 완성된 앱이 아닌 제작 가이드입니다. 생성 결과는 사용하는 AI 도구와 입력 데이터에 따라 다를 수 있으므로 직접 확인해 주세요.
 - 여행 일정, 예약 번호, QR 코드, 숙소 및 비공개 링크 등 개인 정보는 공개 저장소나 공개 웹에 넣지 마세요.
 - 지도와 날씨는 인터넷 연결이 필요합니다.
+
+## 라이선스
+
+이 문서는 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)에 따라 공유됩니다. 사용 및 재배포 시 출처를 [Hyunmin99/travel-notebook](https://github.com/Hyunmin99/travel-notebook)으로 표시하고, 수정한 경우 변경 사항을 밝혀 주세요.
